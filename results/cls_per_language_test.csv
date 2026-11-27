@@ -1,0 +1,5 @@
+language,Questions,Accuracy,95% CI,Macro F1
+English,213,0.760563,70% to 81%,0.738854
+Sesotho,75,0.226667,15% to 33%,0.193816
+Setswana,75,0.2,13% to 30%,0.172024
+isiZulu,75,0.28,19% to 39%,0.203049

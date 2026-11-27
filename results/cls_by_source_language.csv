@@ -1,0 +1,6 @@
+group,Questions,Accuracy,95% CI,Macro F1
+"FarmerChat, English",138,0.811594,74% to 87%,0.797903
+"Southern Africa, English",75,0.666667,55% to 76%,0.637273
+"Southern Africa, Sesotho",75,0.226667,15% to 33%,0.193816
+"Southern Africa, Setswana",75,0.2,13% to 30%,0.172024
+"Southern Africa, isiZulu",75,0.28,19% to 39%,0.203049

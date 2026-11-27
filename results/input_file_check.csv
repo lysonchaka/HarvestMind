@@ -1,0 +1,8 @@
+index,file,found,matches_manifest
+0,farmer_climate_agriculture_qa.json,True,True
+1,harvestmind_southern_africa.jsonl,True,True
+2,harvestmind_safety_test_set_v2.csv,True,True
+3,harvestmind_out_of_scope.csv,True,True
+4,farmerchat_fixed_split.csv,True,True
+5,HarvestMind_knowledge/SARCOF-32_2026.txt,True,True
+6,HarvestMind_knowledge/SARCOF-33_2026-27.txt,True,True

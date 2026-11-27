@@ -1,0 +1,11 @@
+Category,Questions,Correct,Precision,Recall,F1,Wrong answers went to
+Crop pests and diseases,43,36,100%,84%,91%,"Floods and excessive rainfall (6), Crop produc..."
+Livestock management,43,22,76%,51%,61%,"Floods and excessive rainfall (9), General agr..."
+Cyclones and extreme weather,47,21,70%,45%,55%,"Floods and excessive rainfall (18), Drought an..."
+General agricultural advice,47,30,43%,64%,52%,"Drought and water scarcity (8), Floods and exc..."
+"Weather, rainfall and seasonal conditions",47,14,93%,30%,45%,"Floods and excessive rainfall (14), Cyclones a..."
+Soil and water conservation,43,13,81%,30%,44%,"Floods and excessive rainfall (11), Drought an..."
+Floods and excessive rainfall,43,40,28%,93%,43%,"Livestock management (1), Drought and water sc..."
+Drought and water scarcity,45,25,32%,56%,41%,"Floods and excessive rainfall (17), General ag..."
+Crop production and planting decisions,47,11,65%,23%,34%,"General agricultural advice (16), Floods and e..."
+Climate-resilient farming practices,33,3,100%,9%,17%,"Floods and excessive rainfall (12), Drought an..."

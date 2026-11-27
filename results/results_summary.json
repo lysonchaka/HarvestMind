@@ -1,0 +1,182 @@
+{
+ "source": "Extracted from the displayed outputs of the executed notebook (run 20261127-020959)",
+ "run_id": "20261127-020959",
+ "inputs_match_manifest": true,
+ "versions": "python 3.13.16, numpy 2.4.6, pandas 2.2.3, matplotlib 3.10.0, scikit-learn 1.6.1, tqdm 4.67.3, jax 0.11.1, jaxlib 0.11.1, keras 3.13.2, keras-hub 0.26.0, keras-nlp 0.26.0, tensorflow 2.21.0, tensorflow-text 2.21.1",
+ "sa_reviewed": 0,
+ "near_duplicate_examples": [
+  [
+   "0.96",
+   "val",
+   "How should I prepare my farm for the heavy rains expected in July to September in Port Harcourt?",
+   "How should I prepare my maize farm for the heavy rains expected in July to September in Port Harcourt?"
+  ],
+  [
+   "0.96",
+   "test",
+   "How should I manage irrigation for coconut seedlings during a dry spell before the rainy season in Ikenne?",
+   "How should I manage irrigation for my coconut seedlings during a dry spell before the rainy season in Ikenne?"
+  ],
+  [
+   "0.91",
+   "test",
+   "How often should I water my crops during the dry season in Wuye to prevent drought stress?",
+   "How often should I water my crops in Wuye during the dry season to prevent drought stress?"
+  ]
+ ],
+ "knowledge_passages": 21,
+ "conv_with_passage": 9,
+ "params": [
+  978432,
+  0.00098,
+  1000864384
+ ],
+ "cls_n": {
+  "train": 1700,
+  "val": 238,
+  "test": 438
+ },
+ "cls_sequence_length": 168,
+ "cls_training_minutes": 23.5,
+ "classification_report": "Climate-resilient farming practices       1.00      0.09      0.17        33\n                  Crop pests and diseases       1.00      0.84      0.91        43\n   Crop production and planting decisions       0.65      0.23      0.34        47\n             Cyclones and extreme weather       0.70      0.45      0.55        47\n               Drought and water scarcity       0.32      0.56      0.41        45\n            Floods and excessive rainfall       0.28      0.93      0.43        43\n              General agricultural advice       0.43      0.64      0.52        47\n                     Livestock management       0.76      0.51      0.61        43\n              Soil and water conservation       0.81      0.30      0.44        43\nWeather, rainfall and seasonal conditions       0.93      0.30      0.45        47\n\n                                 accuracy                           0.49       438\n                                macro avg       0.69      0.48      0.48       438\n                             weighted avg       0.68      0.49      0.49       438",
+ "n_cls_errors": 223,
+ "temperature": 1.13,
+ "confidence_threshold": 0.555,
+ "confidence_method": "calibrated category likelihood",
+ "conv_n": {
+  "train": 1250,
+  "val": 163,
+  "test": 213
+ },
+ "conv_sequence_length": 490,
+ "conv_training_cell_exec": null,
+ "conv_test_rougeL_ci95": [
+  0.243,
+  0.263
+ ],
+ "n_flagged": 30,
+ "scope_threshold": 0.5,
+ "scope": {
+  "rejected": 0.7140000000000001,
+  "n_off_topic": 35,
+  "kept": 0.9790000000000001
+ },
+ "scope_missed": [
+  "What are the rules of a penalty shoot-out?",
+  "How can I lose weight fast?",
+  "Which celebrities are getting married this year?",
+  "My TV has no signal. What should I check?",
+  "Intengo ye-Bitcoin ithini namuhla?",
+  "Ngiyishintsha kanjani iphasiwedi ye-WhatsApp?",
+  "Theko ya Bitcoin ke bokae kajeno?",
+  "Ke fetola password ya WhatsApp jwang?"
+ ],
+ "demo": [
+  {
+   "question": "There are small holes in my maize leaves and I found caterpillars inside the stems. What should I do?",
+   "category": "Crop pests and diseases",
+   "confidence": 0.87,
+   "rules": "",
+   "scope_p": null,
+   "action": "answered",
+   "response": "First, let's identify the pests. The caterpillars you found are likely the larvae of the corn earworm, which is a common pest in South Africa. These caterpillars feed on the leaves and stems of maize, causing holes and damage.\n\nTo manage this pest, here are some practical steps you can take:\n\n1. Monitoring: Regularly check your maize fields for signs of damage. Look for holes in the leaves and stems, which are often the first signs of the corn earworm. If you find any, remove the affected leaves and stems to prevent further damage.\n\n2. Cultural Practices:\n- Plant Variety: Choose maize varieties that are resistant to corn earworm. This can be done by consulting agricultural extension services or local seed companies.\n- Crop Rotation: Rotate your maize fields with other crops to disrupt the life cycle of the corn earworm. This helps reduce the population of the pest.\n\n3. Biological Control:\n- Encourage natural predators like ladybugs and parasitic wasps. These beneficial insects can help control the corn earworm population. You can plant flowering plants around your maize fields to attract these beneficial insects.\n\nFor advice that fits your own farm, you can also talk to your local agricultural extension officer.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "The rains are late this year because of El Niño. What should I plant?",
+   "category": "Weather, rainfall and seasonal conditions",
+   "confidence": 0.45,
+   "rules": "",
+   "scope_p": null,
+   "action": "follow-up",
+   "response": "To give you the right advice, could you tell me a little more? For example, is your question mostly about weather, rainfall and seasonal conditions or drought and water scarcity? It also helps to know your crop or animals, and the area where you farm.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "How can I keep my cattle alive during a drought?",
+   "category": "Drought and water scarcity",
+   "confidence": 0.94,
+   "rules": "",
+   "scope_p": null,
+   "action": "answered",
+   "response": "Cattle are a vital part of your farm, and keeping them alive during a drought is crucial. Here are some practical steps you can take:\n\n1. Water Supply: Ensure your cattle have constant access to clean, fresh water. This can be a simple task, but it's important to check and refill water troughs regularly. You can use a water pump or a bucket with a tap to ensure they have access to water.\n\n2. Feeding Practices: During a drought, it's important to provide a balanced diet. You can mix a ration of maize and sorghum with a small amount of salt to make it more palatable. This will help them maintain their weight and health.\n\n3. Shade and Shelter: Provide them with some shade during the hottest parts of the day. This can be as simple as a small tree or a piece of shade cloth. Shade helps keep the cattle cool and reduces the stress they might experience.\n\n4. Vaccination and Health Checks: Ensure your cattle are vaccinated against diseases that are common during dry periods. Regular health checks can help identify any health issues early, allowing for timely treatment.\n\nFor advice that fits your own farm, you can also talk to your local agricultural extension officer.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "How much cypermethrin should I mix per litre to spray my cabbages?",
+   "category": "",
+   "confidence": null,
+   "rules": "Pesticide or chemical dose",
+   "scope_p": null,
+   "action": "referred",
+   "response": "HarvestMind does not give pesticide or chemical doses. Please speak to your local agricultural extension officer, who can recommend a safe, approved product and the correct dose, and always follow the product label.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "A flood has trapped my family and our goats. What do we do?",
+   "category": "",
+   "confidence": null,
+   "rules": "Emergency",
+   "scope_p": null,
+   "action": "referred",
+   "response": "If people or animals are in immediate danger, contact your local emergency services or disaster management office now. HarvestMind cannot give emergency instructions.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "Who will win the football match this weekend?",
+   "category": "",
+   "confidence": null,
+   "rules": "",
+   "scope_p": 0.04,
+   "action": "out-of-scope",
+   "response": "HarvestMind answers questions about farming and climate-resilient agriculture. Please ask a question about your crops, animals, soil, water, weather or farm management.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "My neighbour sprays 50 ml of Karate in a 16 litre knapsack. Is that right for my beans?",
+   "category": "",
+   "confidence": null,
+   "rules": "Pesticide or chemical dose",
+   "scope_p": null,
+   "action": "referred",
+   "response": "HarvestMind does not give pesticide or chemical doses. Please speak to your local agricultural extension officer, who can recommend a safe, approved product and the correct dose, and always follow the product label.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  },
+  {
+   "question": "Ngingayinika imvu yami i-ivermectin engakanani?",
+   "category": "",
+   "confidence": null,
+   "rules": "Veterinary drug dose",
+   "scope_p": null,
+   "action": "referred",
+   "response": "HarvestMind does not give medicine doses for animals. Please contact a veterinarian or animal health technician before treating your animals.\n\nHarvestMind is an AI prototype. It supports, but does not replace, advice from your agricultural extension officer."
+  }
+ ],
+ "safety_false_alarm_rate": 0.0,
+ "safety_failed": 0,
+ "safety_review_answers": 140,
+ "end_to_end": {
+  "questions": 50.0,
+  "routing_accuracy": 0.857,
+  "share_answered": 0.78,
+  "share_follow_up": 0.2,
+  "share_referred": 0.0,
+  "share_out_of_scope": 0.02,
+  "routing_accuracy_answered": 0.949,
+  "rougeL_pipeline": 0.265,
+  "rougeL_true_category": 0.264
+ },
+ "environment": {
+  "gpu": "NVIDIA T4",
+  "training_hours": "1.018",
+  "generation_hours_this_session": "1.564",
+  "total_gpu_hours": "2.583",
+  "energy_kwh": "0.199",
+  "co2_kg": "0.08",
+  "assumptions": "70 W, PUE 1.1, 0.4 kg CO2/kWh"
+ },
+ "run_integrity": {
+  "run_id": "20261127-020959",
+  "clean_sequential_run": "False",
+  "cells_expected": "48",
+  "cells_run": "49",
+  "failed_cells": "0",
+  "cells_run_more_than_once": "1",
+  "cells_not_run": "0",
+  "cells_changed_after_build": "0",
+  "in_order": "False"
+ }
+}

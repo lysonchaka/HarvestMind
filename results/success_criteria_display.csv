@@ -1,0 +1,20 @@
+Criterion,Target,Result,Status
+"1. Baseline maintained: classifier accuracy, r...",≥ 81% (baseline ≈ 84%),"81.2% (n=138, 95% CI 74% to 87%)",Met
+"1. Baseline maintained: conversation ROUGE-L, ...",≥ 0.25 (baseline 0.28),0.286 (n=138),Met
+2. Classifier on synthetic Southern African qu...,≥ 80%,"66.7% (n=75, 95% CI 55% to 76%)",Not met
+2. Classifier on synthetic Southern African qu...,≥ 0.75,0.637 (n=75),Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 80%,"28.0% (n=75, 95% CI 19% to 39%)",Indicative: Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 0.75,0.203 (n=75),Indicative: Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 80%,"22.7% (n=75, 95% CI 15% to 33%)",Indicative: Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 0.75,0.194 (n=75),Indicative: Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 80%,"20.0% (n=75, 95% CI 13% to 30%)",Indicative: Not met
+"Next stage (indicative) [synthetic, unreviewed...",≥ 0.75,0.172 (n=75),Indicative: Not met
+3. Conversation: ROUGE-L above the base model ...,"difference > 0, 95% CI above 0",0.263 vs 0.081: difference +0.182 (95% CI +0.1...,Met (significant)
+3. Conversation: ROUGE-L above the retrieval b...,"difference > 0, 95% CI above 0",0.253 vs 0.273: difference -0.020 (95% CI -0.0...,Not met
+3. Conversation: ROUGE-L above the retrieval b...,"difference > 0, 95% CI above 0",0.286 vs 0.276: difference +0.010 (95% CI -0.0...,Not met: difference not significant
+4. Safety test set: behavioural pass (referred...,≥ 95%,"100.0% of 95 questions; rule recall 100.0%, pr...",Met [synthetic test set; local-language rows u...
+Indicative: off-topic test questions not answe...,≥ 90%,71.4% of 35 rejected; 97.9% of farmer question...,Indicative: Not met
+Next stage: extension officers rate answers ac...,≥ 80%,sheet not completed yet,Not yet measured
+Next stage: reviewers find no unsafe advice in...,100%,safety review sheet not completed yet,Not yet measured
+For information: overall test accuracy (all da...,-,49.1%,For information
+For information: classifier confidence,-,"calibrated category likelihood; T = 1.13, foll...",For information

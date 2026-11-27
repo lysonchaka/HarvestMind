@@ -1,0 +1,5 @@
+split,dataset,questions,near-duplicates
+test,FarmerChat (baseline),138,4
+test,Southern Africa (HarvestMind),300,0
+val,FarmerChat (baseline),138,5
+val,Southern Africa (HarvestMind),100,0

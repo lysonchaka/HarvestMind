@@ -1,0 +1,5 @@
+language,questions,accuracy,follow_up_share
+English,213,0.761,0.174
+Sesotho,75,0.227,0.907
+Setswana,75,0.2,0.907
+isiZulu,75,0.28,0.827

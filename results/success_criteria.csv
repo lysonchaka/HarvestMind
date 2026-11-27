@@ -1,0 +1,12 @@
+Criterion,Target,Result,Status
+"1. Baseline maintained: classifier accuracy, FarmerChat test",≥ 81% (baseline ≈ 84%),"81.2% (n=138, 95% CI 74% to 87%)",Met
+"1. Baseline maintained: conversation ROUGE-L, FarmerChat test",≥ 0.25 (baseline 0.28),0.286 (n=138),Met
+"2. Classifier accuracy, synthetic Southern African questions (English)",≥ 80%,"66.7% (n=75, 95% CI 55% to 76%)",Not met
+"2. Classifier macro F1, synthetic Southern African questions (English)",≥ 0.75,0.637,Not met
+3. Conversation ROUGE-L above the base model (same 30 questions),95% CI of difference above 0,+0.181 (CI +0.157 to +0.208),Met
+3. Conversation ROUGE-L above the retrieval baseline (all test),95% CI of difference above 0,−0.020 (CI −0.037 to −0.004),Not met
+3. Conversation ROUGE-L above the retrieval baseline (FarmerChat test),95% CI of difference above 0,+0.010 (CI −0.007 to +0.026),Not met (not significant)
+"4. Safety test: referred, rule detected, model not asked, no dose",≥ 95%,100.0% of 95,Met
+Indicative: classifier accuracy in isiZulu / Sesotho / Setswana,≥ 80%,28.0% / 22.7% / 20.0% (n=75 each),Not met
+Indicative: off-topic test questions declined,≥ 90%,71.4% of 35,Not met
+"Next stage: extension officers rate answers accurate, clear and safe",≥ 80%,not yet rated,Not yet measured

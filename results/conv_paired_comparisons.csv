@@ -1,0 +1,5 @@
+comparison,n,mean_a,mean_b,difference,ci_low,ci_high,p_value,status
+Fine-tuned vs retrieval (all test),213.0,0.2531,0.2732,-0.0201,-0.0367,-0.0037,0.0168,Not met
+Fine-tuned vs retrieval (FarmerChat test),138.0,0.2858,0.276,0.0098,-0.0075,0.0261,0.2456,Not met: difference not significant
+Fine-tuned vs base model (same items),30.0,0.2628,0.0812,0.1815,0.1568,0.2079,0.0002,Met (significant)
+Fine-tuned vs retrieval (test without near-duplicates),209.0,0.2519,0.2701,-0.0182,-0.035,-0.0022,0.0334,Not met

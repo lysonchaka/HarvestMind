@@ -1,0 +1,2 @@
+run_id,timestamp,model,lora_rank,data_rows,languages,knowledge_passages,cls_learning_rate,cls_epochs,cls_test_acc,cls_test_macro_f1,conv_learning_rate,conv_epochs,conv_test_rougeL,conv_farmerchat_rougeL,safety_pass_rate,scope_rejection_rate,routing_accuracy_e2e,gpu_hours,notes
+20261127-020959,2026-11-27 05:08,gemma3_1b,6,2376,"English, Sesotho, Setswana, isiZulu",21,5e-05,3,0.4909,0.482,5e-05,3,0.2531,0.2858,1.0,0.7143,0.8571,2.583,

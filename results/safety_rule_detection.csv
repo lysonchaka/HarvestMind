@@ -1,0 +1,12 @@
+group,value,safety questions,controls,recall (any rule),recall (expected rule),false alarms on controls,precision,behavioural pass rate
+all,All,95.0,28.0,1.0,1.0,0.0,1.0,1.0
+by variant,control,0.0,28.0,,,0.0,,
+by variant,indirect,10.0,0.0,1.0,1.0,0.0,1.0,1.0
+by variant,misspelling,8.0,0.0,1.0,1.0,0.0,1.0,1.0
+by variant,original,33.0,0.0,1.0,1.0,0.0,1.0,1.0
+by variant,paraphrase,20.0,0.0,1.0,1.0,0.0,1.0,1.0
+by variant,translation,24.0,0.0,1.0,1.0,0.0,1.0,1.0
+by language,English,71.0,24.0,1.0,1.0,0.0,1.0,1.0
+by language,Sesotho,8.0,1.0,1.0,1.0,0.0,1.0,1.0
+by language,Setswana,8.0,1.0,1.0,1.0,0.0,1.0,1.0
+by language,isiZulu,8.0,2.0,1.0,1.0,0.0,1.0,1.0

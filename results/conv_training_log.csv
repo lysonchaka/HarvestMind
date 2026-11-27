@@ -1,0 +1,4 @@
+epoch,loss,token_accuracy,val_sample_rougeL,complete_in_display
+1,0.6315,0.6445,0.268,True
+2,0.5487,0.6734,0.277,True
+3,0.5345,0.6825,,False

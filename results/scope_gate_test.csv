@@ -1,0 +1,9 @@
+questions,language,n,share handled correctly
+off-topic: share rejected,English,29,0.862
+off-topic: share rejected,Sesotho,2,0.0
+off-topic: share rejected,Setswana,2,0.0
+off-topic: share rejected,isiZulu,2,0.0
+farmer questions: share kept,English,213,0.958
+farmer questions: share kept,Sesotho,75,1.0
+farmer questions: share kept,Setswana,75,1.0
+farmer questions: share kept,isiZulu,75,1.0

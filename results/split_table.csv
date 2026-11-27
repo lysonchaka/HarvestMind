@@ -1,0 +1,7 @@
+dataset,split language,test,train,val,All
+FarmerChat (baseline),English,138,1100,138,1376
+Southern Africa (HarvestMind),English,75,150,25,250
+Southern Africa (HarvestMind),Sesotho,75,150,25,250
+Southern Africa (HarvestMind),Setswana,75,150,25,250
+Southern Africa (HarvestMind),isiZulu,75,150,25,250
+All,,438,1700,238,2376

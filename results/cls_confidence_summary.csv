@@ -1,0 +1,4 @@
+group,Questions,Accuracy (likelihood routing),Mean confidence
+All test questions,438,0.491,0.534
+Confidence ≥ 0.55 (answered),203,0.813,0.803
+Confidence < 0.55 (follow-up question),235,0.213,0.301

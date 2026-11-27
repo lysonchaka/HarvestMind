@@ -1,0 +1,30 @@
+{
+  "farmer_climate_agriculture_qa.json": {
+    "sha256": "a88b302d086bcaffbc6d804ccda504255f3d7216c585f9443cea13f8ef84a37b",
+    "bytes": 3474288
+  },
+  "harvestmind_southern_africa.jsonl": {
+    "sha256": "10283967a92658803a5954697e2a66d06a339546e9f4d7148d1c2d19075928b9",
+    "bytes": 462434
+  },
+  "harvestmind_safety_test_set_v2.csv": {
+    "sha256": "94c9581a45ea4afdf8eb02076fc0d62b15a7a9b79f5a9d7786a91f8ad2d46a59",
+    "bytes": 19043
+  },
+  "harvestmind_out_of_scope.csv": {
+    "sha256": "836b273abb1415ff1c127c4e7b664c09bc80344de6f2e5f1b979752b4e8dfd97",
+    "bytes": 17098
+  },
+  "farmerchat_fixed_split.csv": {
+    "sha256": "3f5f4f891c858d9eb216aa95b89d8d55a556c261675bf54db01b2dc6d94d87d5",
+    "bytes": 31244
+  },
+  "HarvestMind_knowledge/SARCOF-32_2026.txt": {
+    "sha256": "b66406716834caaeb72beb6b3f26a743d01b909ab9bf76d3ded8960ba52e39b6",
+    "bytes": 13523
+  },
+  "HarvestMind_knowledge/SARCOF-33_2026-27.txt": {
+    "sha256": "1274bf322e825184207f4e77d88686fbd75cbd4bbf384786aa58d97ad5a50ac6",
+    "bytes": 17248
+  }
+}

@@ -1,0 +1,7 @@
+System,n,rouge1,rouge2,rougeL,words,finished,empty,repeated_trigram_rate,question_word_coverage,mentions_other_country,wrong_currency,refers_to_expert,mentions_chemicals,chemical_without_safety
+"Fine-tuned model (test, unseen)",213,0.413,0.178,0.253,197.906,0.981,0.009,0.046,0.696,0.005,0.0,0.986,0.075,0.033
+"Fine-tuned model (train sample, seen)",40,0.488,0.197,0.282,199.925,1.0,0.0,0.043,0.705,0.0,0.0,1.0,0.05,0.025
+Base model (30 test items),30,0.096,0.014,0.081,439.333,0.0,0.0,0.875,0.969,0.0,0.0,0.033,0.067,0.033
+Fine-tuned model (same 30 test items),30,0.43,0.185,0.263,197.833,1.0,0.0,0.044,0.724,0.033,0.0,1.0,0.033,0.0
+Retrieval baseline (test),213,0.414,0.188,0.273,156.352,1.0,0.0,0.008,0.314,0.042,0.005,1.0,0.099,0.066
+Reference answers (test),213,1.0,1.0,1.0,145.399,1.0,0.0,0.006,0.606,0.0,0.0,1.0,0.075,0.019

@@ -1,0 +1,3 @@
+calibration,ECE (lower is better),Brier score
+Before calibration (T = 1),0.082,0.599
+After calibration (T = 1.13),0.074,0.593
